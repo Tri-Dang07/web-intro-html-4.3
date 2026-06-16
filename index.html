@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang Liên Kết Trong Trang (Anchor Link)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.8;
+      margin: 40px;
+    }
+    /* Thêm thuộc tính giúp hiệu ứng cuộn trang mượt mà hơn */
+    html {
+      scroll-behavior: smooth;
+    }
+    .spacer {
+      height: 800px; /* Tạo khoảng trống lớn để xuất hiện thanh cuộn */
+      background: #f4f4f4;
+      margin: 20px 0;
+      padding: 20px;
+      border: 1px dashed #ccc;
+    }
+    #lien-he {
+      background-color: #e2f0d9;
+      padding: 20px;
+      border-left: 5px solid #385723;
+    }
+  </style>
+</head>
+<body>
+  <h1>Ví dụ về liên kết nội bộ trong trang</h1>
+
+  <p>Nhấp vào liên kết bên dưới để nhảy nhanh xuống phần thông tin liên hệ ở cuối trang:</p>
+  
+  <p><a href="#lien-he" style="color: red; font-weight: bold; text-decoration: none;">👇 Cuộn xuống phần Liên Hệ</a></p>
+
+  <div class="spacer">
+    <p><em>(Đoạn giả lập nội dung trang dài... Bạn hãy cuộn chuột xuống hoặc bấm vào link phía trên để kiểm tra tính năng).</em></p>
+  </div>
+
+  <h2 id="lien-he">📞 Thông tin liên hệ</h2>
+  <p>Email: contact@example.com</p>
+  <p>Điện thoại: 0123-456-789</p>
+  <p>Địa chỉ: Hà Nội, Việt Nam</p>
+
+  </body>
+</html>
